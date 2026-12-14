@@ -1,0 +1,2 @@
+export function calculate({appointments,attendance,close,job,margin,ads,fee}){const sales=appointments*attendance/100*close/100;const revenue=sales*job;const spend=ads+fee;return {sales,revenue,spend,multiple:spend?revenue/spend:0,contribution:revenue*margin/100-spend,costPerAppointment:appointments?spend/appointments:0};}
+export const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
